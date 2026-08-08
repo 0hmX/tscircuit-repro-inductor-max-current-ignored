@@ -1,0 +1,2 @@
+43:    "ftype": "simple_inductor",
+44:    "inductance": 0.00001,
